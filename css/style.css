@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #F2E5D5;
+    padding: 10px;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.logo img {
+    width: 150px;
+}
+
+body {
+    background-color: #ebceaa;
+}
+
+.flase {
+    margin: 20px;
+    text-align: center;
+    color: #4c4449;
+    font-family: 'Poppins', sans-serif;
+    flex: 1;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    gap: 50px;
+}
+
+.cafe1 {
+    max-width: 700px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.producto {
+    text-align: center;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 850px;
+    font-family: poppins, sans-serif;
+}
+
+.prod-montana {
+    background: linear-gradient(180deg, #ffffff 0%, #d7ccc8 100%);
+}
+
+.prod-oro {
+    background: linear-gradient(180deg, #fffde7 0%, #ffd54f 100%);
+}
+
+.prod-amazonico {
+    background: linear-gradient(180deg, #fff3e0 0%, #ff8a65 100%);
+}
+
+.producto-precio {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #459900;
+    margin: 25px 0 20px 0;
+}
+
+.producto h2 {
+    margin-bottom: 15px;
+}
+
+.producto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.producto-descripcion {
+    margin: 20px;
+    color: #555;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-comprar {
+    display: block;
+    margin: 20px auto 10px;
+    padding: 12px 30px;
+    background-color: #7bff00;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-comprar:hover {
+    background-color: #01ac56;
+}
+
+footer {
+    background: linear-gradient(180deg, #947456 0%, #c69c7c 100%);
+    color: #272627;
+    padding: 50px 20px 20px;
+    margin-top: 60px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    gap: 30px;
+    text-align: center;
+}
+
+.footer-info h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.footer-copyright {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgb(110, 61, 61);
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
